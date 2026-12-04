@@ -939,3 +939,8 @@ a.ncard:hover figure img { transform: scale(1.04); }
 .more-pubs { margin-top: 64px; }
 #talks .nw-head .ui-copy { margin: 0; color: var(--gray); }
 .tcard { padding-bottom: 40px; }
+
+/* Dec 4: "quantitative" is the keyword for industry partners, so it gets its own mark wherever it leads */
+.q { color: var(--oak); }
+b.q { font: 700 .92em var(--condensed); letter-spacing: .12em; text-transform: uppercase; }
+.home-hero .q { color: var(--gold); }

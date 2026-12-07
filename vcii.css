@@ -989,3 +989,7 @@ b.q { font: 700 .92em var(--condensed); letter-spacing: .12em; text-transform: u
   .ra-intro code { white-space: normal; }
   .reu { grid-template-columns: 1fr; gap: 16px; margin-top: 64px; padding: 28px 24px; }
 }
+
+/* AI stat band (Option B, 2026-12-07): phrases replace grant/modality numbers */
+.stat-band.ai i { display: block; margin-bottom: 12px; color: var(--oak); font: 700 13px var(--sans); font-style: normal; letter-spacing: .12em; text-transform: uppercase; }
+.stat-band.ai b { font-size: clamp(32px, 3.4vw, 46px); color: var(--ink); }

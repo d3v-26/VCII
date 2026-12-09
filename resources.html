@@ -3,8 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Imaging, computing and data resources available through VCII.">
+  <meta name="description" content="ImageVU, AI computing, and clinical data for imaging AI at Vanderbilt.">
   <title>Resources · VCII</title>
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta name="theme-color" content="#1c1c1c">
   <link rel="stylesheet" href="vcii.css">
 </head>
 <body>
@@ -20,20 +24,37 @@
     </nav>
   </header>
   <main id="main">
-    <section class="page-hero text-only"><div class="wrap ph-grid">
-      <div class="ph-copy"><p class="eyebrow">Resources</p><h1>What you can use through VCII.</h1><p class="lede">Scanners and cores at VUIIS, computing for AI, and imaging linked to the clinical record.</p><div class="page-index"><a href="#imaging">Imaging at VUIIS</a><a href="#computing">AI and computing</a><a href="#data">Data</a></div></div>
-      
+    <section class="page-hero"><div class="wrap ph-grid">
+      <div class="ph-copy"><p class="eyebrow">Resources</p><h1>Data for imaging AI.</h1><p class="lede">ImageVU links Vanderbilt's clinical imaging to the health record. VCII builds AI on it with VUMC and VALIANT.</p><div class="page-index"><a href="#imagevu">ImageVU</a><a href="#partners">Partners</a><a href="#computing">Computing</a><a href="#vuiis">Imaging at VUIIS</a></div></div>
+      <div class="ph-media"><img fetchpriority="high" src="assets/photos/gore-talk-hero.webp" alt="Dr. Gore presents brain imaging data across the lifespan" style="object-position:center"></div>
     </div></section>
-    <section class="section" id="imaging"><div class="wrap">
-      <div class="reveal narrow"><h2>12+ modalities at VUIIS</h2><p class="lede">A 42,000 sq ft, four-floor research facility with human and small-animal imaging centers, a radiochemistry core, and a center for computational imaging.</p></div>
-      <article class="cluster reveal"><div class="cl-media"><img fetchpriority="high" src="assets/photos/vuiis-tractography.webp" alt="Brain tractography from the VUIIS Center for Computational Imaging"></div><div><h3>MRI</h3><div class="mods"><div><h4>3T and 7T human MRI</h4><p>Two 3T scanners and a 7T whole-body system.</p></div><div><h4>Functional and diffusion MRI</h4><p>fMRI, including signals in white matter, and diffusion imaging of tissue microstructure.</p></div><div><h4>MR spectroscopy</h4><p>In vivo measurement of tissue chemistry and metabolism.</p></div><div><h4>Preclinical MRI</h4><p>Small-animal MRI from 4.7T to 15T.</p></div></div></div></article><article class="cluster reveal"><div class="cl-media"><img loading="lazy" decoding="async" src="assets/photos/vuiis-preclinical.webp" alt="Preclinical imaging at the VUIIS Center for Small Animal Imaging"></div><div><h3>Molecular and X-ray imaging</h3><div class="mods"><div><h4>PET/CT and SPECT</h4><p>Human PET/CT and preclinical PET and SPECT, supported by a radiochemistry core.</p></div><div><h4>CT and DXA</h4><p>X-ray CT and dual-energy X-ray absorptiometry.</p></div></div></div></article><article class="cluster reveal"><div class="cl-media"><img loading="lazy" decoding="async" src="assets/photos/retina-closeup.webp" alt="A smartphone retinal camera held to a patient's eye"></div><div><h3>Ultrasound, optical and tissue</h3><div class="mods"><div><h4>Ultrasound</h4><p>Diagnostic and high-resolution ultrasound, plus focused ultrasound.</p></div><div><h4>Optical imaging</h4><p>OCT, NIRS, bioluminescence and fluorescence imaging.</p></div><div><h4>Retinal imaging</h4><p>Fundus and OCT imaging as a window on brain health.</p></div><div><h4>Digital pathology</h4><p>Whole-slide imaging, read with AI alongside radiology.</p></div></div></div></article>
-      <p class="ui-copy" style="color:var(--gray);margin-top:24px">Source and images: <a href="https://www.vumc.org/vuiis/resources">VUIIS resources</a>.</p>
+    <section class="section" id="imagevu"><div class="wrap">
+      <div class="imagevu reveal">
+        <div class="iv-copy">
+          <h2>Millions of clinical scans, ready for research.</h2>
+          <p class="lede">ImageVU is Vanderbilt's research imaging repository: MRI, CT, and PET from Vanderbilt Health since 2006, each study linkable to identified or de-identified clinical data.</p>
+          <div class="button-row"><a class="button" href="https://victr.vumc.org/imagevu/">ImageVU at VICTR</a><a class="text-link" href="https://doi.org/10.1016/j.jbi.2025.104905">Read the ImageVU paper →</a></div>
+        </div>
+        <div class="iv-stats"><dl><div><dt>12.9M</dt><dd>MRI and CT series</dd></div><div><dt>1.36M</dt><dd>imaging studies</dd></div><div><dt>453,403</dt><dd>patients</dd></div><div><dt>66</dt><dd>published papers</dd></div></dl><p>As of December 2024, from 75 project requests (J Biomed Inform, 2025).</p></div>
+      </div>
+      <ol class="iv-flow reveal" aria-label="How a study reaches a research project"><li><h3>Clinical PACS</h3><p>Every CT, MRI, and PET study is read clinically at Vanderbilt Health.</p></li><li><h3>Research PACS</h3><p>A nightly copy lands in a dedicated research archive in the cloud.</p></li><li><h3>RD and SD Discover</h3><p>Image metadata joins the identified and de-identified record, so cohorts are found by diagnosis, exam, and date.</p></li><li><h3>Your AI project</h3><p>Studies are de-identified and released for viewing, bulk download, or high-performance computing.</p></li></ol>
     </div></section>
-    <section class="section cream"><div class="wrap duo-panels reveal">
-      <div class="panel dark-panel" id="computing"><img loading="lazy" decoding="async" src="assets/photos/student-workstation.webp" alt=""><div><h2>AI and computing</h2><p>Foundation models, agentic AI, digital twins, reconstruction and segmentation, built with VUIIS's Center for Computational Imaging and Vanderbilt research computing.</p></div></div>
-      <div class="panel" id="data"><h2>Data in full clinical context</h2><p>Vanderbilt Health brings imaging together with health records, clinical notes, genomics, and longitudinal outcomes, and VCII works with partner centers on multi-center data.</p><a class="text-link" href="collaborate.html#inquiry-form">Ask about data access →</a></div>
+
+    <section class="section cream" id="partners"><div class="wrap">
+      <h2 class="reveal">Where VCII, VUMC, and VALIANT meet</h2>
+      <div class="partners reveal"><div class="partner"><h3>VUMC</h3><p>Runs ImageVU through VICTR. Its Integrated Data Access and Services Core finds, extracts, and de-identifies studies as a billable service.</p><a class="text-link" href="https://victr.vumc.org/imagevu/">ImageVU at VICTR →</a></div><div class="partner"><h3>VALIANT</h3><p>The Vanderbilt Lab for Immersive AI Translation brings AI and data science for imaging at scale.</p><a class="text-link" href="https://www.vanderbilt.edu/valiant/">VALIANT →</a></div><div class="partner"><h3>VCII</h3><p>Brings the imaging questions and AI across the imaging cycle, and helps teams scope a project before they request data.</p><a class="text-link" href="collaborate.html#inquiry-form">Contact us →</a></div></div>
     </div></section>
-    <section class="cta-band"><div class="wrap cta-grid"><div><h2>Need a resource? We'll connect you to the right core.</h2></div><div><a class="button light" href="collaborate.html#inquiry-form">Contact us</a></div></div></section>
+
+    <section class="section" id="computing"><div class="wrap duo-panels reveal">
+      <div class="panel dark-panel"><img loading="lazy" decoding="async" src="assets/photos/student-workstation.webp" alt=""><div><h2>AI and computing</h2><p>Foundation models, agentic AI, digital twins, reconstruction, and segmentation, built with VUIIS's Center for Computational Imaging and Vanderbilt research computing.</p></div></div>
+      <div class="panel panel-line" id="data"><h2>Data in full clinical context</h2><p>Beyond ImageVU, Vanderbilt Health brings imaging together with clinical notes, genomics, and long-term outcomes. VCII also works with partner centers on multi-center data.</p></div>
+    </div></section>
+
+    <section class="section tight" id="vuiis"><div class="wrap vuiis-strip reveal">
+      <p>Looking for scanners and imaging cores? VCII is housed in the Vanderbilt University Institute of Imaging Science.</p>
+      <a class="text-link" href="https://www.vumc.org/vuiis/resources">VUIIS resources →</a>
+    </div></section>
+    <section class="cta-band"><div class="wrap cta-grid"><div><h2>Planning an imaging AI project? We'll help you find the data.</h2></div><div><a class="button light" href="collaborate.html#inquiry-form">Contact us</a></div></div></section>
   </main>
   <footer class="site-footer"><div class="wrap">
     <div class="footer-brand-row"><img loading="lazy" decoding="async" class="footer-logo" src="assets/VCII_official_logo/V_Centered_INTELL_IMAGING_Black.webp" alt="Vanderbilt Center for Intelligent Imaging"><p class="footer-note">The Vanderbilt Center for Intelligent Imaging resides within the Vanderbilt University Institute of Imaging Science (VUIIS) at Vanderbilt Health.</p></div>

@@ -993,3 +993,33 @@ b.q { font: 700 .92em var(--condensed); letter-spacing: .12em; text-transform: u
 /* AI stat band (Option B, 2026-12-07): phrases replace grant/modality numbers */
 .stat-band.ai i { display: block; margin-bottom: 12px; color: var(--oak); font: 700 13px var(--sans); font-style: normal; letter-spacing: .12em; text-transform: uppercase; }
 .stat-band.ai b { font-size: clamp(32px, 3.4vw, 46px); color: var(--ink); }
+
+/* ---------- ImageVU + AI projects (2026-12-09 feedback round) ---------- */
+.imagevu { display: grid; grid-template-columns: 1.25fr .75fr; gap: clamp(32px, 5vw, 72px); align-items: start; }
+.iv-copy h2 { margin: 10px 0 18px; }
+.iv-copy .ui-copy { max-width: 58ch; color: var(--gray); }
+.iv-copy .button-row { margin-top: 26px; display: flex; flex-wrap: wrap; gap: 14px 24px; align-items: center; }
+.iv-stats { margin: 0; padding: 28px 30px; background: var(--ink); color: #fff; display: grid; grid-template-columns: 1fr 1fr; gap: 26px 22px; }
+.iv-stats dt { font: 700 clamp(30px, 3vw, 42px)/1 var(--sans); color: var(--gold); letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+.iv-stats dd { margin: 8px 0 0; font: 16px/1.4 var(--ui); color: #e2ddd3; }
+.iv-stats p { grid-column: 1 / -1; margin: 4px 0 0; padding-top: 16px; border-top: 1px solid rgba(255,255,255,.18); font: 14px/1.5 var(--ui); color: #bdb6aa; }
+.iv-steps { list-style: none; counter-reset: iv; margin: clamp(40px, 5vw, 64px) 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; border-top: 2px solid var(--ink); }
+.iv-steps li { counter-increment: iv; padding: 24px 28px 8px 0; }
+.iv-steps li + li { padding-left: 28px; border-left: 1px solid #ddd6ca; }
+.iv-steps li::before { content: "0" counter(iv); display: block; margin-bottom: 10px; font: 700 14px var(--sans); color: var(--oak); letter-spacing: .08em; }
+.iv-steps h3 { margin: 0 0 8px; font: 600 21px/1.3 var(--sans); }
+.iv-steps p { margin: 0; color: var(--gray); font: 17px/1.55 var(--ui); }
+.iv-access { margin-top: 28px; color: var(--gray); max-width: 70ch; }
+.vuiis-strip { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px 32px; padding: 26px 0; border-top: 1px solid #ddd6ca; border-bottom: 1px solid #ddd6ca; }
+.vuiis-strip p { margin: 0; font: 19px/1.5 var(--ui); color: var(--ink); }
+.imagevu-cta { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px 48px; }
+.imagevu-cta > div { max-width: 62ch; }
+.imagevu-cta h2 { margin: 10px 0 14px; }
+.ncard.proj .nc-src { color: var(--gray); }
+.ncard.proj .nc-tag { left: 24px; text-align: right; line-height: 1.35; }
+@media (max-width: 860px) {
+  .imagevu { grid-template-columns: 1fr; }
+  .iv-steps { grid-template-columns: 1fr; }
+  .iv-steps li, .iv-steps li + li { padding: 20px 0; border-left: 0; border-bottom: 1px solid #ddd6ca; }
+}
+.ncard.proj { padding-bottom: 84px; }

@@ -1100,14 +1100,17 @@ a.pj-feature:active { transform: translateY(-1px); }
 .care-photo { margin: 32px 0 0; aspect-ratio: 4 / 3; overflow: hidden; }
 .care-photo img { height: 100%; object-fit: cover; object-position: center 35%; }
 .care-track ol { list-style: none; margin: 0; padding: 0; position: relative; }
-.care-track ol::before { content: ""; position: absolute; left: 7px; top: 12px; bottom: 12px; width: 2px; background: linear-gradient(var(--line), var(--line) 80%, var(--gold)); }
 .care-track li { position: relative; padding: 0 0 34px 48px; }
-.care-track li::before { content: ""; position: absolute; left: 0; top: 7px; width: 16px; height: 16px; border-radius: 50%; background: var(--cream); border: 2px solid var(--ink); }
+.care-track li::before { content: ""; position: absolute; left: 0; top: 7px; width: 16px; height: 16px; border-radius: 50%; background: var(--cream); border: 2px solid var(--ink); box-sizing: border-box; z-index: 1; }
+.care-track li:not(.care-last)::after { content: ""; position: absolute; left: 7px; top: 23px; bottom: -7px; width: 2px; background: var(--line); }
+.care-track li:nth-last-child(2)::after { bottom: -40px; background: linear-gradient(var(--line), var(--gold)); }
 .care-track h3 { margin: 0 0 6px; font: 600 clamp(24px, 2.3vw, 30px)/1.2 var(--sans); letter-spacing: -.01em; }
 .care-track li p { margin: 0; color: var(--gray); font: 18px/1.55 var(--ui); max-width: 46ch; }
-.care-track li.care-last { padding: 26px 28px 28px 48px; margin-left: -0px; background: linear-gradient(120deg, #6b501a, var(--oak) 60%, #b18b46); }
-.care-track li.care-last::before { left: 0; top: 33px; background: var(--gold); border-color: var(--gold); }
-.care-track li.care-last h3, .care-track li.care-last p { color: #fff; }
+/* Last stage: dot stays on the line, gold box starts after it; box text aligns with the other stages. */
+.care-track li.care-last { padding: 0 0 0 32px; }
+.care-track li.care-last::before { top: 40px; background: var(--gold); border-color: var(--gold); }
+.care-box { padding: 30px 28px 30px 16px; background: linear-gradient(120deg, #6b501a, var(--oak) 60%, #b18b46); }
+.care-track .care-box h3, .care-track .care-box p { color: #fff; }
 .care-back { margin: 22px 0 0 48px; font: 17px/1.5 var(--ui); color: var(--ink); }
 .care-back .text-link { margin-left: 6px; }
 @media (max-width: 860px) {
